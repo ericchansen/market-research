@@ -1,0 +1,14 @@
+name: market-research-agent
+metadata:
+  displayName: Market Research Agent
+  description: Retail financial analysis with revenue, market cap, store count trends, and next-year predictions
+project:
+  host: azure
+  services:
+    - type: agent
+      name: market-research-agent
+      language: python
+      startupCommand: python main.py
+      port: 8088
+      protocols:
+        - responses

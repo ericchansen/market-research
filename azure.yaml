@@ -1,0 +1,10 @@
+name: market-research-agent
+metadata:
+  template: market-research-agent@0.1.0
+services:
+  market-research-agent:
+    project: .
+    host: containerapp
+    language: python
+    docker:
+      path: Dockerfile
