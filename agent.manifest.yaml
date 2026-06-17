@@ -1,0 +1,29 @@
+name: market-research-agent
+description: >
+  An AI-powered market research agent for retail financial analysis.
+  Retrieves revenue, market cap, and store count data, then predicts
+  next-year performance with bear/base/bull ranges. Produces structured
+  JSON output and downloadable Excel artifacts.
+metadata:
+  tags:
+    - Agent Framework
+    - Market Research
+    - Financial Analysis
+    - Retail
+    - Bing Grounding
+    - Azure AI Foundry
+template:
+  name: market-research-agent
+  kind: hosted
+  protocols:
+    - protocol: responses
+      version: 1.0.0
+  environment_variables:
+    - name: AZURE_AI_MODEL_DEPLOYMENT_NAME
+      value: "{{AZURE_AI_MODEL_DEPLOYMENT_NAME}}"
+    - name: BING_CONNECTION_ID
+      value: "{{BING_CONNECTION_ID}}"
+resources:
+  - kind: model
+    id: gpt-4o
+    name: AZURE_AI_MODEL_DEPLOYMENT_NAME
